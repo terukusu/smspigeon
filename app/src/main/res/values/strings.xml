@@ -1,0 +1,107 @@
+<resources>
+    <string name="app_name">SMSピジョン</string>
+    <string name="action_email_settings">メール設定</string>
+
+    <!-- Navigation labels -->
+    <string name="filter_list_label">フィルター一覧</string>
+    <string name="filter_edit_label">フィルター編集</string>
+    <string name="email_settings_label">メール設定</string>
+
+    <!-- Filter Edit Screen -->
+    <string name="filter_settings">フィルター設定</string>
+    <string name="filter_name_hint">フィルター名 *</string>
+    <string name="filter_rules">フィルタールール</string>
+    <string name="add_rule">+ ルールを追加</string>
+    <string name="forward_email_hint">転送先メールアドレス *</string>
+    <string name="priority_hint">優先度 (数値、大きいほど優先)</string>
+    <string name="cancel">キャンセル</string>
+    <string name="delete">削除</string>
+    <string name="save">保存</string>
+    <string name="update">更新</string>
+
+    <!-- Filter Rule Item -->
+    <string name="rule_condition">条件：</string>
+    <string name="rule_and">且つ (AND)</string>
+    <string name="rule_or">または (OR)</string>
+    <string name="rule_field_sender">送信元</string>
+    <string name="rule_field_body">本文</string>
+    <string name="rule_connector">が</string>
+    <string name="rule_pattern_hint">パターン</string>
+    <string name="rule_use_regex">正規表現を使用</string>
+    <string name="delete_rule">削除</string>
+
+    <!-- Validation messages -->
+    <string name="error_filter_name_required">フィルター名を入力してください</string>
+    <string name="error_email_invalid">有効なメールアドレスを入力してください</string>
+    <string name="error_rule_required">少なくとも1つのルールを追加してください</string>
+    <string name="error_rule_pattern_required">ルール%1$dのパターンを入力してください</string>
+    <string name="error_rule_regex_invalid">ルール%1$d: 無効な正規表現パターンです</string>
+    <string name="msg_filter_added">フィルターを追加しました</string>
+    <string name="msg_filter_updated">フィルターを更新しました</string>
+    <string name="msg_filter_deleted">フィルターを削除しました</string>
+
+    <!-- Email Settings Screen -->
+    <string name="email_enable">メール転送を有効にする</string>
+    <string name="email_info_gmail">Gmail使用時の注意:\n• サーバー: smtp.gmail.com\n• 2段階認証を有効化\n• アプリパスワードを生成（16文字）\n• パスワード欄にアプリパスワードを入力</string>
+    <string name="email_smtp_server">SMTPサーバー</string>
+    <string name="email_smtp_port">ポート番号</string>
+    <string name="email_username">ユーザーID（メールアドレス）</string>
+    <string name="email_password">パスワード</string>
+    <string name="email_encryption">暗号化方式</string>
+    <string name="email_encryption_tls">TLS - 推奨</string>
+    <string name="email_encryption_ssl">SSL</string>
+    <string name="email_test_section">テストメール送信</string>
+    <string name="email_test_recipient">テスト送信先メールアドレス</string>
+    <string name="email_test_send">テストメール送信</string>
+    <string name="email_test_sending">送信中...</string>
+
+    <!-- Email Settings Validation -->
+    <string name="error_smtp_server_required">SMTPサーバーを入力してください</string>
+    <string name="error_smtp_port_invalid">ポート番号が正しくありません</string>
+    <string name="error_username_invalid">ユーザーID（メールアドレス）が正しくありません</string>
+    <string name="error_password_required">パスワードを入力してください</string>
+    <string name="error_test_recipient_invalid">テスト送信先メールアドレスが正しくありません</string>
+    <string name="msg_settings_saved">設定を保存しました</string>
+    <string name="msg_test_email_sent">テストメールを送信しました</string>
+    <string name="error_auth_failed">認証に失敗しました。ユーザーIDとパスワードを確認してください</string>
+    <string name="error_connection_failed">サーバーに接続できませんでした。SMTPサーバーとポート番号を確認してください</string>
+    <string name="error_send_failed">送信に失敗しました: %1$s</string>
+
+    <!-- Test Email Content -->
+    <string name="test_email_subject">SMSピジョン - テストメール</string>
+    <string name="test_email_body">これはSMSピジョンからのテストメールです。\n\n設定内容:\n- SMTPサーバー: %1$s\n- ポート: %2$d\n- 暗号化: %3$s\n- 送信元: %4$s\n\nこのメールが正常に受信できれば、設定は正しく動作しています。\n\n---\nSMSピジョン</string>
+    <string name="encryption_tls">TLS</string>
+    <string name="encryption_ssl">SSL</string>
+
+    <!-- SMS Receiver -->
+    <string name="sms_forward_subject">SMS転送: %1$s</string>
+    <string name="sms_forward_body">SMS転送通知\n\nフィルター名: %1$s\n送信元: %2$s\n受信日時: %3$s\n\n本文:\n%4$s\n\n---\nSMSピジョン</string>
+
+    <!-- Filter List -->
+    <string name="priority_format">優先度: %1$d</string>
+    <string name="drag_handle">ドラッグして並び替え</string>
+
+    <!-- Filter Test -->
+    <string name="filter_test_title">マッチングテスト</string>
+    <string name="filter_test_sender">テスト送信元</string>
+    <string name="filter_test_body">テスト本文</string>
+    <string name="filter_test_button">テストを実行</string>
+    <string name="filter_test_result_title">マッチ結果:</string>
+    <string name="filter_test_sender_match">送信元: %1$s</string>
+    <string name="filter_test_body_match">本文: %1$s</string>
+    <string name="filter_test_overall_match">総合: 転送される</string>
+    <string name="filter_test_overall_no_match">総合: 転送されない</string>
+    <string name="filter_test_match_symbol">○</string>
+    <string name="filter_test_no_match_symbol">×</string>
+
+    <!-- Email Enable Dialog -->
+    <string name="email_enable_dialog_title">メール転送を有効にしますか？</string>
+    <string name="email_enable_dialog_message">メール設定が入力されていますが、転送機能が無効になっています。有効にして保存しますか？</string>
+    <string name="email_enable_dialog_yes">有効にする</string>
+    <string name="email_enable_dialog_no">無効のまま保存</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="yes">はい</string>
+    <string name="no">いいえ</string>
+</resources>

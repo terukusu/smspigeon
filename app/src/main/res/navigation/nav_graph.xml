@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/FilterListFragment">
+
+    <fragment
+        android:id="@+id/FilterListFragment"
+        android:name="org.terukusu.smspigeon.FilterListFragment"
+        android:label="@string/filter_list_label"
+        tools:layout="@layout/fragment_filter_list">
+
+        <action
+            android:id="@+id/action_FilterListFragment_to_FilterEditFragment"
+            app:destination="@id/FilterEditFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/FilterEditFragment"
+        android:name="org.terukusu.smspigeon.FilterEditFragment"
+        android:label="@string/filter_edit_label"
+        tools:layout="@layout/fragment_filter_edit">
+
+        <action
+            android:id="@+id/action_FilterEditFragment_to_FilterListFragment"
+            app:destination="@id/FilterListFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/EmailSettingsFragment"
+        android:name="org.terukusu.smspigeon.EmailSettingsFragment"
+        android:label="@string/email_settings_label"
+        tools:layout="@layout/fragment_email_settings" />
+</navigation>
