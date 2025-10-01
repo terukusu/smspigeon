@@ -30,4 +30,9 @@
         android:name="org.terukusu.smspigeon.EmailSettingsFragment"
         android:label="@string/email_settings_label"
         tools:layout="@layout/fragment_email_settings" />
+    <fragment
+        android:id="@+id/HistoryFragment"
+        android:name="org.terukusu.smspigeon.HistoryFragment"
+        android:label="@string/history_label"
+        tools:layout="@layout/fragment_history" />
 </navigation>

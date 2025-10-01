@@ -3,6 +3,11 @@
     xmlns:tools="http://schemas.android.com/tools"
     tools:context="org.terukusu.smspigeon.MainActivity">
     <item
+        android:id="@+id/HistoryFragment"
+        android:orderInCategory="90"
+        android:title="@string/history_label"
+        app:showAsAction="never" />
+    <item
         android:id="@+id/action_email_settings"
         android:orderInCategory="100"
         android:title="@string/action_email_settings"

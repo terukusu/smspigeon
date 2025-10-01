@@ -12,6 +12,9 @@ interface SmsLogDao {
     @Query("SELECT * FROM sms_logs ORDER BY receivedAt DESC LIMIT :limit")
     fun getRecentLogs(limit: Int = 100): LiveData<List<SmsLog>>
 
+    @Query("SELECT * FROM sms_logs WHERE forwarded = 1 ORDER BY forwardedAt DESC")
+    fun getForwardedLogs(): LiveData<List<SmsLog>>
+
     @Query("SELECT * FROM sms_logs WHERE forwarded = 0 ORDER BY receivedAt ASC")
     suspend fun getUnforwardedLogs(): List<SmsLog>
 

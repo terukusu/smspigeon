@@ -100,6 +100,11 @@
     <string name="email_enable_dialog_yes">有効にする</string>
     <string name="email_enable_dialog_no">無効のまま保存</string>
 
+    <!-- History Screen -->
+    <string name="history_label">転送履歴</string>
+    <string name="no_forwarding_history">転送履歴がありません</string>
+    <string name="forwarded_to">転送先: %1$s</string>
+
     <!-- Common -->
     <string name="ok">OK</string>
     <string name="yes">はい</string>

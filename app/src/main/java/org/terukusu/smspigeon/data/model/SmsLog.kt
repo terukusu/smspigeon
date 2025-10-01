@@ -28,4 +28,12 @@ data class SmsLog(
     val forwarded: Boolean = false,
     val forwardedAt: Long? = null,
     val errorMessage: String? = null
-)
+) {
+    fun getMessagePreview(maxLength: Int = 50): String {
+        return if (body.length <= maxLength) {
+            body
+        } else {
+            body.take(maxLength) + "..."
+        }
+    }
+}
